@@ -1,0 +1,31 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symboler og obfuskering
+app.*.symbols
+app.*.map.json
+
+# Android (se også android/.gitignore)
+/android/.kotlin/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Diverse
+*.log
+*.swp
+.DS_Store
+.env
